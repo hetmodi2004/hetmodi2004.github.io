@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Het Modi | Portfolio</title>
+<meta name="description" content="Het Modi, Junior Data Analyst and M.Sc. Data Science student in Germany. Projects in SQL, Python, Power BI and business intelligence.">
+<link rel="canonical" href="https://hetmodi2004.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hetmodi2004.github.io/">
+<meta property="og:title" content="Het Modi | Portfolio">
+<meta property="og:description" content="Junior Data Analyst: SQL, Python, Power BI and business intelligence projects.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b1f3a'/%3E%3Cpath d='M7 25V15h4v10zm7 0V7h4v18zm7 0V11h4v14z' fill='%232dd4bf'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--navy:#0b1f3a;--bg:#fff;--soft:#f2f6f9;--ink:#10213a;--mute:#526179;--line:#d9e2ec;--teal:#0f766e;--mint:#2dd4bf}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1a2b;--soft:#15233a;--ink:#eaf0f8;--mute:#a9b8ce;--line:#2a3b57;--teal:#4fd9c8}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{background:var(--bg);color:var(--ink);font:1.0625rem/1.65 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3,.brand,.num{font-family:Sora,system-ui,sans-serif;line-height:1.2}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+.wrap{max-width:68rem;margin:auto;padding:0 1.25rem}
+.top{position:sticky;top:0;z-index:5;background:var(--navy);border-bottom:1px solid #ffffff1f}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;min-height:4rem}
+.brand{color:#fff;text-decoration:none;font-weight:700;letter-spacing:.03em}
+nav{display:flex;gap:1.4rem}
+nav a{color:#dbe6f5;text-decoration:none;font-size:.95rem;padding:.5rem 0}
+nav a:hover,nav a.on{color:var(--mint)}
+#menu{display:none;background:none;border:1px solid #ffffff55;border-radius:6px;color:#fff;font:inherit;padding:.3rem .8rem;cursor:pointer}
+.hero{background:var(--navy);color:#fff;padding:5rem 0}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:3.5rem;align-items:center}
+h1{font-size:clamp(2.6rem,7vw,4.4rem);letter-spacing:-.02em}
+.role{color:var(--mint);font-weight:500;margin:.75rem 0 1.25rem}
+.hero p{max-width:36rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.75rem}
+.btn{border:1px solid var(--mint);border-radius:6px;padding:.6rem 1.2rem;font-weight:600;text-decoration:none;color:var(--mint);transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:#2dd4bf22}
+.btn.main,.btn.main:hover{background:var(--mint);color:var(--navy)}
+.alt{font-size:.9rem;margin-top:.8rem;color:#b8c7dd}.alt a{color:#fff}
+.chart{background:#ffffff0d;border:1px solid #ffffff22;border-radius:10px;padding:1.5rem}
+.chart h2{font-size:1.05rem;margin-bottom:1.25rem}
+.chart .num{font-size:2rem;color:var(--mint)}
+.bar{height:.8rem;background:var(--mint);border-radius:2px;margin:.35rem 0 1.4rem;transform-origin:left;animation:grow 1s ease-out}
+.chart small{color:#b8c7dd;display:block}
+@keyframes grow{from{transform:scaleX(0)}}
+section{padding:4.5rem 0}
+section.soft{background:var(--soft)}
+h2{font-size:1.8rem;margin-bottom:1.75rem}
+.lead{max-width:44rem;font-size:1.15rem}
+.project{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:1.75rem;margin-bottom:1.25rem}
+.project:first-of-type{border-top:4px solid var(--teal)}
+.project h3{font-size:1.25rem;max-width:44rem}
+.metrics{display:flex;flex-wrap:wrap;gap:1rem 2.5rem;margin:1.25rem 0;padding:1rem 0;border-block:1px solid var(--line)}
+.metrics b{display:block;font:700 1.5rem/1.3 Sora,system-ui,sans-serif;color:var(--teal)}
+.metrics span{font-size:.9rem;color:var(--mute)}
+.project p{max-width:46rem}
+.tools{color:var(--mute);font-size:.95rem;margin-top:.8rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
+.grid h3{font-size:1.05rem;border-bottom:2px solid var(--teal);padding-bottom:.5rem;margin-bottom:.75rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:4px;padding:.2rem .65rem;font-size:.95rem}
+.timeline{list-style:none;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.75rem 1.5rem}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;background:var(--teal)}
+.timeline h3{font-size:1.1rem}.timeline p{color:var(--mute)}
+.contact{background:var(--navy);color:#fff}
+footer{background:var(--navy);color:#b8c7dd;border-top:1px solid #ffffff1f;padding:1.5rem 0;font-size:.9rem}
+.js .reveal{opacity:0;transform:translateY(12px);transition:opacity .5s,transform .5s}
+.js .reveal.show{opacity:1;transform:none}
+@media (max-width:760px){
+.hero{padding:3rem 0}.hero .wrap{grid-template-columns:1fr;gap:2.5rem}
+section{padding:3rem 0}.project{padding:1.25rem}
+.js #menu{display:block}
+nav{width:100%;flex-wrap:wrap;gap:0 1.25rem}
+.js nav{display:none;flex-direction:column;padding-bottom:.75rem}
+.js nav.open{display:flex}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="#home">HET MODI | PORTFOLIO</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main">
+<a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="wrap">
+<div>
+<h1>Het Modi</h1>
+<p class="role">Junior Data Analyst, Business Intelligence, SQL, Python and Power BI</p>
+<p>M.Sc. Data Science student in Germany. I clean, check and analyse data, then show the results in dashboards.</p>
+<div class="btns">
+<a class="btn main" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hetmodi206@gmail.com" target="_blank" rel="noopener noreferrer">Email</a>
+<a class="btn" href="https://linkedin.com/in/het-modi-97a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="btn" href="https://github.com/hetmodi2004" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+<p class="alt">Not using Gmail? <a href="mailto:hetmodi206@gmail.com">Open your email app</a></p>
+</div>
+<figure class="chart">
+<h2>Records in my analytics projects</h2>
+<div class="num">3.69M</div><small>FCC consumer complaints</small>
+<div class="bar" style="width:100%"></div>
+<div class="num">397K</div><small>Airline delay records</small>
+<div class="bar" style="width:10.8%"></div>
+<small>Approximate counts, bars drawn to scale.</small>
+</figure>
+</div>
+</div>
+
+<section id="about">
+<div class="wrap reveal">
+<h2>About me</h2>
+<p class="lead">I am studying for an M.Sc. in Data Science at the University of Europe for Applied Sciences. My project work covers data preparation in Python, SQL analysis in PostgreSQL, KPI development, and reporting with Power BI and Streamlit.</p>
+</div>
+</section>
+
+<section id="projects" class="soft">
+<div class="wrap">
+<h2>Projects</h2>
+
+<article class="project reveal">
+<h3>Telecommunications Consumer Complaint Intelligence and Business Intelligence Decision Support System</h3>
+<div class="metrics">
+<div><b>3.69M</b><span>complaint records (approx.)</span></div>
+<div><b>Individual</b><span>M.Sc. capstone</span></div>
+<div><b>2026</b><span>to present</span></div>
+</div>
+<p>A Python pipeline loads the FCC Consumer Complaints Dataset into PostgreSQL. I cleaned and validated it, investigated missing values and duplicates, wrote SQL queries and KPIs, and built a dashboard for trends, categories, geography and data quality. Transparent, threshold-based rules turn findings into decision support.</p>
+<p class="tools">Python, Pandas, SQLAlchemy, psycopg2, PostgreSQL, Streamlit, Plotly</p>
+</article>
+
+<article class="project reveal">
+<h3>Airline Delay Analysis</h3>
+<div class="metrics">
+<div><b>397K</b><span>records (approx.)</span></div>
+<div><b>2003–2025</b><span>data period</span></div>
+</div>
+<p>I cleaned US Bureau of Transportation Statistics data, then built a Power BI report and a Streamlit dashboard to show delay trends and compare airlines and routes.</p>
+<p class="tools">Python, Power BI, Streamlit</p>
+</article>
+
+<article class="project reveal">
+<h3>Decoration Management System</h3>
+<div class="metrics">
+<div><b>2025</b><span>Bachelor’s final-year project</span></div>
+</div>
+<p>A web-based system for managing decoration services, with MongoDB for data storage and retrieval.</p>
+<p class="tools">MongoDB, web development</p>
+</article>
+</div>
+</section>
+
+<section id="skills">
+<div class="wrap reveal">
+<h2>Skills</h2>
+<div class="grid">
+<div><h3>Programming and analysis</h3><ul class="tags"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li></ul></div>
+<div><h3>Databases and querying</h3><ul class="tags"><li>SQL</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>SQLAlchemy</li></ul></div>
+<div><h3>BI and visualisation</h3><ul class="tags"><li>Power BI</li><li>Excel</li><li>Streamlit</li><li>Plotly</li></ul></div>
+<div><h3>Tools</h3><ul class="tags"><li>Git</li><li>GitHub</li><li>Jupyter Notebook</li><li>pgAdmin</li></ul></div>
+</div>
+</div>
+</section>
+
+<section id="experience" class="soft">
+<div class="wrap reveal">
+<h2>Experience</h2>
+<ol class="timeline">
+<li><h3>Working Student / Host</h3><p>Gamestate Berlin, July 2026 to present</p></li>
+<li><h3>Web Developer Intern</h3><p>Krtya Technologies, May to October 2025</p></li>
+<li><h3>Web Development Intern</h3><p>Prodigy InfoTech, March 2025</p></li>
+</ol>
+</div>
+</section>
+
+<section id="education">
+<div class="wrap reveal">
+<h2>Education</h2>
+<ol class="timeline">
+<li><h3>M.Sc. Data Science</h3><p>University of Europe for Applied Sciences, Germany<br>September 2025 to August 2027 (expected)</p></li>
+<li><h3>Bachelor of Computer Applications</h3><p>M.K. Institute / Veer Narmad South Gujarat University<br>2022 to April 2025</p></li>
+</ol>
+<p>Languages: English (professional), German (A2), Hindi and Gujarati (native)</p>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<div class="wrap">
+<h2>Contact me</h2>
+<p>Email me at hetmodi206@gmail.com, or find me on LinkedIn and GitHub.</p>
+<div class="btns">
+<a class="btn main" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hetmodi206@gmail.com" target="_blank" rel="noopener noreferrer">Email</a>
+<a class="btn" href="https://linkedin.com/in/het-modi-97a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a class="btn" href="https://github.com/hetmodi2004" target="_blank" rel="noopener noreferrer">GitHub</a>
+</div>
+<p class="alt">Not using Gmail? <a href="mailto:hetmodi206@gmail.com">Open your email app</a></p>
+</div>
+</section>
+</main>
+<footer><div class="wrap">HET MODI | PORTFOLIO</div></footer>
+
+<script>
+(function(){
+var menu=document.getElementById('menu'),nav=document.getElementById('nav');
+document.documentElement.classList.add('js');
+function toggle(open){nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open)}
+menu.addEventListener('click',function(){toggle(!nav.classList.contains('open'))});
+nav.addEventListener('click',function(e){if(e.target.tagName==='A')toggle(false)});
+var items=document.querySelectorAll('.reveal');
+if(!('IntersectionObserver' in window)){items.forEach(function(i){i.classList.add('show')});return}
+var io=new IntersectionObserver(function(entries){
+entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}});
+},{threshold:0,rootMargin:'0px 0px -40px'});
+items.forEach(function(i){io.observe(i)});
+})();
+</script>
+</body>
+</html>
